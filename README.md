@@ -2,7 +2,7 @@
  
 **`Estudante em Analise e Desenvolvimento de Sistemas`**
 
-Me chamo Douglas Smolareck Vieira, tenho 29 anos e sou natural do Rio Grande do Sul. Estou cursando o ensino superior em Analise e Desenvolvimento de Sistemas, com o curso a distancia na faculdade Uniasselvi. Sou apaixonado por tecnologia e jogos em geral. Busco aprendizado em tudo relacionado a tecnologia.
+Me chamo Douglas Smolareck Vieira, tenho 30 anos e sou natural do Rio Grande do Sul. Estou cursando o ensino superior em Analise e Desenvolvimento de Sistemas, com o curso a distancia na faculdade Uniasselvi. Sou apaixonado por tecnologia e jogos em geral. Busco aprendizado em tudo relacionado a tecnologia.
 
 <p align="left"> 
     <a href="https://github.com/DouglasSVieira/DouglasSVieira/stargazers">
