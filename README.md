@@ -15,7 +15,7 @@ Tradutor universal para Linux e Windows, 8 línguas, funciona offline e leve: l�
 - Tradução e localização de jogos para PT-BR
 - Automação de tarefas repetitivas com scripts
 - Instaladores e ferramentas simples para usuário comum
-- HTML, CSS e Git/GitHub
+- Python, HTML, CSS e Git/GitHub
 
 ### 🎯 Buscando
 Primeira oportunidade júnior remota em automação, suporte ou tecnologia.
