@@ -1,6 +1,6 @@
 ## Traduzo jogos para PT-BR e automatizo o que é repetitivo
 
-Estudante de Análise e Desenvolvimento de Sistemas na Uniasselvi, na última matéria. Trabalho com tradução de jogos para PT-BR e automação com ajuda de IA: levanto o requisito, monto a solução, testo como usuário comum e entrego funcionando.
+Análise e Desenvolvimento de Sistemas na Uniasselvi: matérias concluídas, extensão em andamento. Trabalho com tradução de jogos para PT-BR e automação com ajuda de IA: levanto o requisito, monto a solução, testo como usuário comum e entrego funcionando.
 
 ### 🌌 Projetos em destaque
 **[Universe for Sale — Tradução PT-BR completa](https://github.com/DouglasSVieira/Universe-for-Sale-PTBR-Translation)**
@@ -10,6 +10,9 @@ Estudante de Análise e Desenvolvimento de Sistemas na Uniasselvi, na última ma
 
 **[UniChat — Tradutor de chat de jogos em tempo real](https://github.com/DouglasSVieira/UniChat)**
 Tradutor universal para Linux e Windows, 8 línguas, funciona offline e leve: lê o chat do jogo, traduz para a língua de quem joga e traduz a resposta para a língua escolhida. Um arquivo só para instalar, atualizar e desinstalar. [Release v1.2](https://github.com/DouglasSVieira/UniChat/releases/tag/v1.2)
+
+**[Tem PT-BR? — Quais jogos da Steam têm português brasileiro](https://douglassvieira.github.io/tem-pt-br/)**
+Site gratuito, sem baixar nada: catálogo conferido de jogos com PT-BR oficial, tradução de fã ou sem PT-BR oficial, com enquete “Queremos essa tradução” e ranking dos mais votados. [Repositório](https://github.com/DouglasSVieira/tem-pt-br)
 
 ### 🛠️ O que eu faço
 - Tradução e localização de jogos para PT-BR
