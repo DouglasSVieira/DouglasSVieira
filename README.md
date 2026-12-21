@@ -8,8 +8,8 @@ Análise e Desenvolvimento de Sistemas na Uniasselvi: matérias concluídas, hor
 
 ▶ [Vídeo de apresentação](https://youtu.be/6cq3SBQb1-Q)
 
-**[UniChat — Tradutor de chat de jogos em tempo real](https://github.com/DouglasSVieira/UniChat)**
-Tradutor universal para Linux e Windows (Windows em beta), 8 línguas, funciona offline depois de baixar os modelos da sua língua: lê o chat do jogo, traduz para a língua de quem joga e traduz a resposta para a língua escolhida. Um arquivo só para instalar, atualizar e desinstalar. [Release v1.2](https://github.com/DouglasSVieira/UniChat/releases/tag/v1.2)
+**UniChat — Tradutor de chat de jogos em tempo real (em reformulação)**
+Tradutor de chat de jogos que lê as mensagens na tela e traduz entre inglês e português, funcionando offline. Está em reformulação: estou refazendo uma versão simples e funcional, e ela volta a público quando estiver testada e aprovada no uso real.
 
 **[Tem PT-BR? — Quais jogos da Steam têm português brasileiro](https://douglassvieira.github.io/tem-pt-br/)**
 Site gratuito, sem baixar nada: catálogo conferido de jogos com PT-BR oficial, tradução de fã ou sem PT-BR oficial, com enquete “Queremos essa tradução” e ranking dos mais votados. [Repositório](https://github.com/DouglasSVieira/tem-pt-br)
